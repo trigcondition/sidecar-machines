@@ -1,0 +1,14 @@
+{
+  "id": "twinperc.perc",
+  "kind": "machine",
+  "version": "2.1.0",
+  "compatible_from": "1.0.0",
+  "name": "TPFM",
+  "short": "TPFM",
+  "author": "amnmkkr",
+  "licence": "MIT",
+  "board": "pi5",
+  "api": 2,
+  "sha256": "07f8cd12ebc47ce7ae8d99ef6d13062a5ed8c3f9c1e1e288cdcb5d122af99845",
+  "description": "A two-oscillator percussion voice laid out like a semi-modular drum synth: two VCOs with their own levels, FM and hard sync, noise, a ladder filter (LP or HP) and VCO, filter and amp decays. Rebuilt in 2.x to be easy to play: no setting of page 1 kills the sound. Kicks, tuned toms, snares, clangs, zaps and hats."
+}
